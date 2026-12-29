@@ -1,0 +1,6 @@
+there is 4 types of chain 
+1. simple chain   # very easy
+2. sequential chain # very easy
+3. parallel chain 
+4. conditional chain 
+

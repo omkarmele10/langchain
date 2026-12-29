@@ -1,0 +1,39 @@
+#langchain
+langchain
+langchain-core
+langchain-classic
+langchain-community
+langchain-experimental   
+langchain_chroma
+
+#openai
+langchain-openai
+openai
+tiktoken # tokenizer library 
+
+#Anthropic
+langchain-Anthropic
+
+#goggle
+langchain-google-genai
+google-genai
+
+# ollama
+langchain-ollama
+
+#huggingface
+langchain-huggingface
+transformers
+huggingface-hub
+
+# en
+python-dotenv
+pypdf
+
+#Machine learning utilites
+numpy
+scikit-learn
+
+# vector db
+chromadb 
+
