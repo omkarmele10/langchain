@@ -1,10 +1,24 @@
+# py
+pydantic
+python-dotenv
+pypdf
+requests
+
+#Machine learning utilites
+numpy
+scikit-learn
+
 #langchain
 langchain
 langchain-core
 langchain-classic
 langchain-community
-langchain-experimental   
+langchain-experimental
 langchain_chroma
+
+# tool-calling langchain
+duckduckgo-search
+
 
 #openai
 langchain-openai
@@ -26,14 +40,12 @@ langchain-huggingface
 transformers
 huggingface-hub
 
-# en
-python-dotenv
-pypdf
 
-#Machine learning utilites
-numpy
-scikit-learn
 
 # vector db
 chromadb 
 
+
+faiss-cpu # Facebook AI Similarity Search, Open-source
+wikipedia
+youtube-transcript-api
